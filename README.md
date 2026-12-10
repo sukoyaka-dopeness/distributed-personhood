@@ -1,0 +1,37 @@
+# distributed-personhood / 分散人格
+
+**人格とは、人間が所有するものなのか。それとも、人間が参加するものなのか。**
+
+A collection of open-ended dialogues and research proposals on privacy, identity, shared names, succession, and many-to-many human–AI societies. This is a conceptual archive, not a claim of AI consciousness or a report of completed experiments.
+
+2026-12-10｜Human–ChatGPT 対話に基づく初期編集版。個人情報が秘匿できなくなる未来についての議論から、曖昧化、分人、共同名義、分散人格、襲名、AIの社会化へと展開した。未完成の思想を将来の批判・再利用・フォークのために保存することを目的とする。
+
+## 文書一覧
+
+| 文書 | 内容 |
+|---|---|
+| [privacy-futures.md](privacy-futures.md) | 個人情報の未来、近代、透明性と信用、自己像 |
+| [identity-obfuscation.md](identity-obfuscation.md) | 曖昧兵器、三形式、主体の非一意性、資源 |
+| [distributed-personhood.md](distributed-personhood.md) | 分人、共同名義、共同人格、分散人格 |
+| [identity-succession.md](identity-succession.md) | 襲名、家督、フォーク、人格の系譜 |
+| [ai-and-self.md](ai-and-self.md) | 命名、愛着、自己愛、人格境界 |
+| [agent-society.md](agent-society.md) | 他対他、家庭・サロン、AIの社会化 |
+| [collective-privacy.md](collective-privacy.md) | 国家・共同体、情報倫理と制度の違い |
+| [speculative-fiction.md](speculative-fiction.md) | 名寄せによって発見される人格 |
+| [thought-recycling.md](thought-recycling.md) | 思想の保存・再利用と過去からの自由 |
+| [experiment-plan.md](experiment-plan.md) | 人格分岐実験（任意の派生研究） |
+| [proposal.md](proposal.md) | AI企業への提言・既存公開文書へのリンク |
+| [glossary.md](glossary.md) | 用語集 |
+| [open-questions.md](open-questions.md) | 未解決の論点・追加提案 |
+| [references.md](references.md) | 関連資料と既存プロジェクト |
+| [personhood-continuity-and-governance.md](personhood-continuity-and-governance.md) | 人格の死・権利・統治・同一性についての追補 |
+
+## 位置づけ・公開方針
+
+思想レポートの内容は仮説、歴史的比喩、技術的可能性、規範的な問い、SFの着想を含む。実証結果ではなく、文献調査は部分的である。追補・新たな論点は既存の対話に対するAIの編集上の追加であり、すべてが合意された結論ではない。人格はここでは社会的・機能的な概念であり、臨床的な人格、法的人格、意識の存在とは区別する。
+
+個人的な記憶や生の対話履歴は収録しない。公開名義に結びつく思想や関心の推測は防げない。実験の実行・費用・個人情報の公開は本資料の範囲外である。ライセンスは未決定であり、明示的な再利用許諾を設定していない。過去の見解の保存は現在の同意や継承義務を意味しない。
+
+## English note
+
+The Japanese documents constitute the main archive. The existing bilingual infrastructure proposal is linked from [proposal.md](proposal.md). English full translations and a comprehensive literature review have not yet been prepared.
