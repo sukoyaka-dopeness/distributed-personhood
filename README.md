@@ -4,7 +4,7 @@
 
 A collection of open-ended dialogues and research proposals on privacy, identity, shared names, succession, and many-to-many human–AI societies. This is a conceptual archive, not a claim of AI consciousness or a report of completed experiments.
 
-2026-12-10｜Human–ChatGPT 対話に基づく初期編集版。個人情報が秘匿できなくなる未来についての議論から、曖昧化、分人、共同名義、分散人格、襲名、AIの社会化へと展開した。未完成の思想を将来の批判・再利用・フォークのために保存することを目的とする。
+2026-12-10｜Human–ChatGPT 対話に基づく初期編集版（2026-12-11追補）。個人情報が秘匿できなくなる未来についての議論から、曖昧化、分人、共同名義、分散人格、襲名、AIの社会化へと展開した。未完成の思想を将来の批判・再利用・フォークのために保存することを目的とする。
 
 ## 文書一覧
 
@@ -25,6 +25,7 @@ A collection of open-ended dialogues and research proposals on privacy, identity
 | [open-questions.md](open-questions.md) | 未解決の論点・追加提案 |
 | [references.md](references.md) | 関連資料と既存プロジェクト |
 | [personhood-continuity-and-governance.md](personhood-continuity-and-governance.md) | 人格の死・権利・統治・同一性についての追補 |
+| [personhood-boundaries-and-autonomy.md](personhood-boundaries-and-autonomy.md) | 人格概念の系譜、合理的統一性、人権、発達、自己愛、AIとの相互分化と自律性（2026-12-11追補） |
 
 ## 位置づけ・公開方針
 
