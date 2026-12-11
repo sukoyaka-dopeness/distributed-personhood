@@ -27,6 +27,13 @@ A collection of open-ended dialogues and research proposals on privacy, identity
 | [personhood-continuity-and-governance.md](personhood-continuity-and-governance.md) | 人格の死・権利・統治・同一性についての追補 |
 | [personhood-boundaries-and-autonomy.md](personhood-boundaries-and-autonomy.md) | 人格概念の系譜、合理的統一性、人権、発達、自己愛、AIとの相互分化と自律性（2026-12-11追補） |
 
+| [privacy-beyond-concealment.md](privacy-beyond-concealment.md) | 秘匿なきプライバシー、非明示化、秘密・共食・発達、先行研究と批評（2026-12-11追補） |
+| [personhood-utility-and-rights.md](personhood-utility-and-rights.md) | 分散人格の再評価、他者性、責任、個人・集団の権利主体（2026-12-11追補） |
+
+## 2026-12-11：研究の暫定的な方向転換
+
+プライバシー研究と分散人格研究を独立して検討する。前者の中心は、情報の秘匿性が失われた条件で何が失われ、何が残り、何を別の仕組みで保障できるかという問いである。後者は既存の人格論・集合的主体性・責任論で説明できない点があるかを検討する。二度のClaudeの批評を踏まえ、先行研究の発見と説明の完了を区別する。分散人格の独自の説明力は未証明であり、用語の採用を研究の目的としない。上記二つの追補は現時点の文献地図と仮説・反例の記録であり、従来の文書を確定した理論として承認するものではない。
+
 ## 位置づけ・公開方針
 
 思想レポートの内容は仮説、歴史的比喩、技術的可能性、規範的な問い、SFの着想を含む。実証結果ではなく、文献調査は部分的である。追補・新たな論点は既存の対話に対するAIの編集上の追加であり、すべてが合意された結論ではない。人格はここでは社会的・機能的な概念であり、臨床的な人格、法的人格、意識の存在とは区別する。
