@@ -26,9 +26,17 @@ A collection of open-ended dialogues and research proposals on privacy, identity
 | [references.md](references.md) | 関連資料と既存プロジェクト |
 | [personhood-continuity-and-governance.md](personhood-continuity-and-governance.md) | 人格の死・権利・統治・同一性についての追補 |
 | [personhood-boundaries-and-autonomy.md](personhood-boundaries-and-autonomy.md) | 人格概念の系譜、合理的統一性、人権、発達、自己愛、AIとの相互分化と自律性（2026-12-11追補） |
-
 | [privacy-beyond-concealment.md](privacy-beyond-concealment.md) | 秘匿なきプライバシー、非明示化、秘密・共食・発達、先行研究と批評（2026-12-11追補） |
 | [personhood-utility-and-rights.md](personhood-utility-and-rights.md) | 分散人格の再評価、他者性、責任、個人・集団の権利主体（2026-12-11追補） |
+
+| [privacy-transparency-followup.md](privacy-transparency-followup.md) | 透明性・羞恥・権利・情報受領と検証格差（2026-12-15追補） |
+| [information-debris-dynamics.md](information-debris-dynamics.md) | 情報デブリ、検証崩壊、初期値依存の数理モデル、先行研究（2026-12-15追補） |
+| [trust-regeneration.md](trust-regeneration.md) | 信用の再生産、贈与、インセンティブ、不確実性への耐性（2026-12-15追補） |
+| [public-verification-infrastructure.md](public-verification-infrastructure.md) | 市民のAI資源、OSINT、公共プール、政治参加、自然エネルギー検証施設（2026-12-15追補） |
+
+## 2026-12-15：情報デブリ社会と公共的検証への展開
+
+情報の透明性と検証可能性は別であり、検証資源の格差が権力格差を再生産する可能性を検討する。情報環境の劣化、信用の再生産、検証能力の公共財化を独立した研究軸とする。数理モデルは仮定の帰結を示すもので、社会全体の臨界点や不可逆性を実証したものではない。近接する先行研究を明示し、独自性を前提にしない。公共検証施設は構想段階で、実装・費用試算は未実施。新規文書の参考資料は今回再確認したものと未再確認の候補を区別した。従来文書の出典の全面監査は未実施。
 
 ## 2026-12-11：研究の暫定的な方向転換
 
