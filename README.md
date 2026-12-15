@@ -28,11 +28,16 @@ A collection of open-ended dialogues and research proposals on privacy, identity
 | [personhood-boundaries-and-autonomy.md](personhood-boundaries-and-autonomy.md) | 人格概念の系譜、合理的統一性、人権、発達、自己愛、AIとの相互分化と自律性（2026-12-11追補） |
 | [privacy-beyond-concealment.md](privacy-beyond-concealment.md) | 秘匿なきプライバシー、非明示化、秘密・共食・発達、先行研究と批評（2026-12-11追補） |
 | [personhood-utility-and-rights.md](personhood-utility-and-rights.md) | 分散人格の再評価、他者性、責任、個人・集団の権利主体（2026-12-11追補） |
-
 | [privacy-transparency-followup.md](privacy-transparency-followup.md) | 透明性・羞恥・権利・情報受領と検証格差（2026-12-15追補） |
 | [information-debris-dynamics.md](information-debris-dynamics.md) | 情報デブリ、検証崩壊、初期値依存の数理モデル、先行研究（2026-12-15追補） |
 | [trust-regeneration.md](trust-regeneration.md) | 信用の再生産、贈与、インセンティブ、不確実性への耐性（2026-12-15追補） |
 | [public-verification-infrastructure.md](public-verification-infrastructure.md) | 市民のAI資源、OSINT、公共プール、政治参加、自然エネルギー検証施設（2026-12-15追補） |
+| [names-relations-and-language-emergence.md](names-relations-and-language-emergence.md) | 命名、関係、複数名義、言語創発、二者・三者の比較実験案（2026-12-15追補） |
+| [personhood-unity-and-falsifiability.md](personhood-unity-and-falsifiability.md) | 人格の定義、身体図式、統一性の複数性、境界の可逆性、反証可能性（2026-12-15追補） |
+
+## 2026-12-15：人格の統一性と命名・言語創発
+
+人格が分散するという前提を保留し、身体、機能、自己認識、社会的認識、法的地位などの異なる境界と統一性を個別に研究する。認識上の抽象化と諸要素の動的な相互作用を区別し、反例と競合モデルによって検討する。命名・言語創発は独立の研究軸として、二者・三者以上の比較実験案を記録する。実験は未実施、独自の説明力と新規性は未証明。新規2文書の文献は対話からの探索候補であり、今回の編集では原典を再照合していない。
 
 ## 2026-12-15：情報デブリ社会と公共的検証への展開
 
