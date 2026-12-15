@@ -34,6 +34,12 @@ A collection of open-ended dialogues and research proposals on privacy, identity
 | [public-verification-infrastructure.md](public-verification-infrastructure.md) | 市民のAI資源、OSINT、公共プール、政治参加、自然エネルギー検証施設（2026-12-15追補） |
 | [names-relations-and-language-emergence.md](names-relations-and-language-emergence.md) | 命名、関係、複数名義、言語創発、二者・三者の比較実験案（2026-12-15追補） |
 | [personhood-unity-and-falsifiability.md](personhood-unity-and-falsifiability.md) | 人格の定義、身体図式、統一性の複数性、境界の可逆性、反証可能性（2026-12-15追補） |
+| [person-perception-roles-and-narrative.md](person-perception-roles-and-narrative.md) | 人物像の知覚、SNS推理ゲーム、ロール、徳、物語、命名と口調（2026-12-15追補） |
+| [agency-scales-and-hypotheses.md](agency-scales-and-hypotheses.md) | 主体と観測尺度、ホロン、階層間通信、E2R、仮説台帳H01–H22、分割・統合（2026-12-15追補） |
+
+## 2026-12-15：主体の階層と検証可能な研究課題
+
+人格、意識、行為主体、観測者による人物像を区別し、学際的な類推を実証の根拠としない。SNS運用者の推理ゲーム、ロールと物語による自己形成、観測尺度、階層間通信、言語創発、エージェントの分割・統合を独立した研究対象として記録する。H06・H09・H11・H13を優先的な予備実験候補とする。仮説台帳は操作的定義・先行研究比較・反証条件の精査前であり、実験結果ではない。今回の追加文書の文献は対話中の探索候補で、原典は再照合していない。
 
 ## 2026-12-15：人格の統一性と命名・言語創発
 
