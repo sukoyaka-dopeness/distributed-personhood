@@ -36,6 +36,12 @@ A collection of open-ended dialogues and research proposals on privacy, identity
 | [personhood-unity-and-falsifiability.md](personhood-unity-and-falsifiability.md) | 人格の定義、身体図式、統一性の複数性、境界の可逆性、反証可能性（2026-12-15追補） |
 | [person-perception-roles-and-narrative.md](person-perception-roles-and-narrative.md) | 人物像の知覚、SNS推理ゲーム、ロール、徳、物語、命名と口調（2026-12-15追補） |
 | [agency-scales-and-hypotheses.md](agency-scales-and-hypotheses.md) | 主体と観測尺度、ホロン、階層間通信、E2R、仮説台帳H01–H22、分割・統合（2026-12-15追補） |
+| [research-methods-and-observer-perspectives.md](research-methods-and-observer-perspectives.md) | 外部批評、AI間対話、観測尺度、シンギュラリティ、構成概念妥当性、文献調査の限界（2026-12-17追補） |
+| [posthumous-personhood-and-temporal-boundaries.md](posthumous-personhood-and-temporal-boundaries.md) | 死後人格、祖霊、来歴、AIの継承と分岐、時間的フラット化、先行研究と実験候補（2026-12-17追補） |
+
+## 2026-12-17：人格の時間的境界と死後の関係の継承
+
+死者の人格を模倣するAIと、死者の人格形成に関与したAIを継承することを区別する。来歴と類似性、因果的残存と知覚的残存、身体の死と社会的な死、人格の時間的フラット化を検討する。Hurtado Hurtado、Meeseら、Hoskins、Morris & Brubaker、Gumbrechtの研究との大きな重複を記録し、確認範囲と未確認事項を明示する。新規性は未確定、実験は未実施。外部批評・研究方法・観測尺度に関する追補も別文書に整理した。創作プロジェクトへの参照資料としても利用できるが、未公開原稿・個人的な自己実験は収録しない。既存のH01–H22は変更しない。
 
 ## 2026-12-15：主体の階層と検証可能な研究課題
 
