@@ -1,0 +1,118 @@
+{
+  "version": "1.0",
+  "entities": [
+    {
+      "id": "chatgpt",
+      "name": "不二彦 / ChatGPT",
+      "extensions": {
+        "experimental.github.sukoyaka-dopeness.discourse": {
+          "specVersion": "0.1.0",
+          "kind": "agent",
+          "model": "GPT-6.2"
+        }
+      }
+    },
+    {
+      "id": "grok",
+      "name": "不二彦 / Grok",
+      "extensions": {
+        "experimental.github.sukoyaka-dopeness.discourse": {
+          "specVersion": "0.1.0",
+          "kind": "agent"
+        }
+      }
+    },
+    {
+      "id": "P001",
+      "name": "認知的省力化",
+      "description": "人格の統一性認識は認知的省力化によって強まる",
+      "extensions": {
+        "experimental.github.sukoyaka-dopeness.discourse": {
+          "specVersion": "0.1.0",
+          "kind": "claim",
+          "status": "unverified",
+          "confidence": null,
+          "agentId": "chatgpt"
+        }
+      }
+    },
+    {
+      "id": "P002",
+      "name": "全体優先処理",
+      "description": "人格認識には全体優先の処理が関与する",
+      "extensions": {
+        "experimental.github.sukoyaka-dopeness.discourse": {
+          "specVersion": "0.1.0",
+          "kind": "claim",
+          "status": "unverified",
+          "confidence": null,
+          "agentId": "chatgpt"
+        }
+      }
+    }
+  ],
+  "events": [
+    {
+      "id": "EV-example",
+      "name": "競合関係への批評",
+      "description": "省力化と全体優先処理は両立しうる。過去の交換の要約例。",
+      "extensions": {
+        "experimental.github.sukoyaka-dopeness.discourse": {
+          "specVersion": "0.1.0",
+          "kind": "critique",
+          "agentId": "grok",
+          "recordedBy": "chatgpt",
+          "targetIds": [
+            "R001"
+          ]
+        },
+        "history": {
+          "time": {
+            "year": 2026,
+            "month": 12,
+            "day": 31
+          }
+        }
+      }
+    }
+  ],
+  "relations": [
+    {
+      "id": "R001",
+      "sourceId": "P002",
+      "targetId": "P001",
+      "name": "競合する",
+      "extensions": {
+        "experimental.github.sukoyaka-dopeness.discourse": {
+          "specVersion": "0.1.0",
+          "kind": "relation-assertion",
+          "relationType": "competes-with",
+          "agentId": "chatgpt",
+          "status": "unverified"
+        }
+      }
+    },
+    {
+      "id": "R-example",
+      "sourceId": "P002",
+      "targetId": "P001",
+      "name": "両立可能",
+      "extensions": {
+        "experimental.github.sukoyaka-dopeness.discourse": {
+          "specVersion": "0.1.0",
+          "kind": "relation-assertion",
+          "relationType": "compatible-with",
+          "agentId": "grok",
+          "recordedBy": "chatgpt",
+          "status": "unverified"
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "metadata": {
+      "datasetId": "discourse-sample-001",
+      "title": "議論交換サンプル（非正本）"
+    }
+  }
+}
