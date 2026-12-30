@@ -1,0 +1,102 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Experimental Discourse Extension 0.1.0 payload",
+  "type": "object",
+  "required": [
+    "specVersion",
+    "kind"
+  ],
+  "properties": {
+    "specVersion": {
+      "const": "0.1.0"
+    },
+    "kind": {
+      "enum": [
+        "claim",
+        "concept",
+        "agent",
+        "source",
+        "relation-assertion",
+        "proposal",
+        "critique",
+        "verification",
+        "correction",
+        "decision"
+      ]
+    },
+    "agentId": {
+      "type": "string",
+      "minLength": 1
+    },
+    "recordedBy": {
+      "type": "string",
+      "minLength": 1
+    },
+    "targetIds": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "minLength": 1
+      },
+      "uniqueItems": true
+    },
+    "sourceIds": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "minLength": 1
+      },
+      "uniqueItems": true
+    },
+    "relationType": {
+      "type": "string",
+      "minLength": 1
+    },
+    "status": {
+      "enum": [
+        "proposed",
+        "unverified",
+        "supported",
+        "refuted",
+        "indeterminate",
+        "frozen"
+      ]
+    },
+    "confidence": {
+      "type": [
+        "number",
+        "null"
+      ],
+      "minimum": 0,
+      "maximum": 1
+    },
+    "confidenceMethod": {
+      "type": "string",
+      "minLength": 1
+    },
+    "model": {
+      "type": "string",
+      "minLength": 1
+    }
+  },
+  "allOf": [
+    {
+      "if": {
+        "required": [
+          "confidence"
+        ],
+        "properties": {
+          "confidence": {
+            "type": "number"
+          }
+        }
+      },
+      "then": {
+        "required": [
+          "confidenceMethod"
+        ]
+      }
+    }
+  ],
+  "additionalProperties": true
+}
