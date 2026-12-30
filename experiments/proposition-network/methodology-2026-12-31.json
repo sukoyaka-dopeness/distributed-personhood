@@ -1,0 +1,137 @@
+{
+  "schema_version": "0.1.0",
+  "created_at": "2026-12-31",
+  "created_by": "chatgpt",
+  "agent": {
+    "id": "chatgpt",
+    "name": "不二彦",
+    "provider": "OpenAI",
+    "model": "GPT-6.2"
+  },
+  "note": "独立した方法論記録。pilot-001への統合差分ではない。E2R互換性未確認。",
+  "entities": [
+    {
+      "id": "M001",
+      "statement": "新規対話を継続し参照時に旧資産を構造化する遅延移行方式",
+      "type": "methodological_proposal",
+      "status": "proposed",
+      "confidence": null,
+      "created_at": "2026-12-31",
+      "created_by": "chatgpt"
+    },
+    {
+      "id": "M002",
+      "statement": "命題と関係の来歴・検証状態を分離する",
+      "type": "methodological_proposal",
+      "status": "proposed",
+      "confidence": null,
+      "created_at": "2026-12-31",
+      "created_by": "chatgpt"
+    },
+    {
+      "id": "M003",
+      "statement": "提案者と要約者を分離する",
+      "type": "methodological_proposal",
+      "status": "proposed",
+      "confidence": null,
+      "created_at": "2026-12-31",
+      "created_by": "chatgpt"
+    },
+    {
+      "id": "M004",
+      "statement": "基本スキーマと用途別プロファイルを分離する",
+      "type": "methodological_proposal",
+      "status": "proposed",
+      "confidence": null,
+      "created_at": "2026-12-31",
+      "created_by": "chatgpt"
+    },
+    {
+      "id": "M005",
+      "statement": "棚卸しを蓄積状態に応じて行う",
+      "type": "methodological_proposal",
+      "status": "proposed",
+      "confidence": null,
+      "created_at": "2026-12-31",
+      "created_by": "chatgpt"
+    },
+    {
+      "id": "M006",
+      "statement": "構文はJSON Schema、意味・運用はMarkdown、批評結果はJSONで保存する",
+      "type": "methodological_proposal",
+      "status": "proposed",
+      "confidence": null,
+      "created_at": "2026-12-31",
+      "created_by": "chatgpt"
+    }
+  ],
+  "relations": [
+    {
+      "id": "MR001",
+      "from": "M005",
+      "to": "M001",
+      "type": "complements"
+    },
+    {
+      "id": "MR002",
+      "from": "M003",
+      "to": "M002",
+      "type": "specializes"
+    },
+    {
+      "id": "MR003",
+      "from": "M006",
+      "to": "M004",
+      "type": "operationalizes_aspect_of"
+    }
+  ],
+  "events": [
+    {
+      "id": "ME001",
+      "date": "2026-12-31",
+      "author": "chatgpt",
+      "type": "exchange_observation",
+      "targets": [
+        "M002",
+        "M003"
+      ],
+      "text": "人間中継のGrok・Claude差分で関係R001と帰属P004/P005への批評を確認。原差分未統合。",
+      "status": "observed_in_conversation",
+      "counts": {
+        "grok": {
+          "entities": 3,
+          "relations": 5,
+          "events": 5
+        },
+        "claude": {
+          "entities": 5,
+          "relations": 5,
+          "events": 18
+        }
+      }
+    },
+    {
+      "id": "ME002",
+      "date": "2026-12-31",
+      "author": "chatgpt",
+      "type": "user_report",
+      "targets": [
+        "M004"
+      ],
+      "text": "音響デバイス間のシーケンス・MIDI CC交換にもE2R形式を使用しているとの報告。仕様未照合。",
+      "status": "reported"
+    },
+    {
+      "id": "ME003",
+      "date": "2026-12-31",
+      "author": "chatgpt",
+      "type": "plan",
+      "targets": [
+        "M004",
+        "M006"
+      ],
+      "text": "現行仕様確認後に暫定スキーマを作成しClaude・Grokに批評を依頼する。",
+      "status": "not_run"
+    }
+  ]
+}
