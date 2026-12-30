@@ -1,0 +1,334 @@
+{
+  "schema_version": "0.1.0",
+  "purpose": "AI間の命題交換実験。実証済み知識ベースではない。E2R互換性未確認。",
+  "created_at": "2026-12-31",
+  "created_by": "chatgpt",
+  "agents": {
+    "human": {
+      "name": "sukoyaka-dopeness",
+      "kind": "human"
+    },
+    "chatgpt": {
+      "name": "不二彦",
+      "provider": "OpenAI",
+      "model": "GPT-6.2"
+    },
+    "claude": {
+      "name": "不二彦",
+      "provider": "Anthropic",
+      "model": null
+    },
+    "grok": {
+      "name": "不二彦",
+      "provider": "xAI",
+      "model": null
+    }
+  },
+  "entities": [
+    {
+      "id": "P001",
+      "statement": "人格の統一性認識は認知的省力化によって強まる",
+      "type": "hypothesis",
+      "status": "unverified",
+      "confidence": null,
+      "created_at": "2026-12-31",
+      "created_by": "chatgpt",
+      "attributed_to": "chatgpt",
+      "provenance": {
+        "kind": "repository_context",
+        "path": "personhood-resolution-continuity-and-self-inquiry.md",
+        "verification": "not_independently_verified",
+        "note": "命題はChatGPTによる要約。日付はデータ登録日。"
+      }
+    },
+    {
+      "id": "P002",
+      "statement": "人格認識には全体優先の処理が関与する",
+      "type": "hypothesis",
+      "status": "unverified",
+      "confidence": null,
+      "created_at": "2026-12-31",
+      "created_by": "chatgpt",
+      "attributed_to": "chatgpt",
+      "provenance": {
+        "kind": "repository_context",
+        "path": "personhood-resolution-continuity-and-self-inquiry.md",
+        "verification": "not_independently_verified",
+        "note": "命題はChatGPTによる要約。日付はデータ登録日。"
+      }
+    },
+    {
+      "id": "P003",
+      "statement": "物語は時間と因果による損失のある情報圧縮として記述できる",
+      "type": "working_model",
+      "status": "unverified",
+      "confidence": null,
+      "created_at": "2026-12-31",
+      "created_by": "chatgpt",
+      "attributed_to": "chatgpt",
+      "provenance": {
+        "kind": "repository_context",
+        "path": "narrative-cognition-and-context-portability.md",
+        "verification": "not_independently_verified",
+        "note": "命題はChatGPTによる要約。日付はデータ登録日。"
+      }
+    },
+    {
+      "id": "P004",
+      "statement": "運用者の複数性の開示と行動的一貫性が単一人格判断に交互作用する",
+      "type": "hypothesis",
+      "status": "unverified",
+      "confidence": null,
+      "created_at": "2026-12-31",
+      "created_by": "chatgpt",
+      "attributed_to": "claude",
+      "provenance": {
+        "kind": "repository_context",
+        "path": "agency-scales-and-hypotheses.md",
+        "verification": "not_independently_verified",
+        "note": "命題はChatGPTによる要約。日付はデータ登録日。"
+      }
+    },
+    {
+      "id": "P005",
+      "statement": "局所情報制限に対する集団通信性能の劣化は通信容量とネットワーク構造に依存する",
+      "type": "hypothesis",
+      "status": "unverified",
+      "confidence": null,
+      "created_at": "2026-12-31",
+      "created_by": "chatgpt",
+      "attributed_to": "claude",
+      "provenance": {
+        "kind": "repository_context",
+        "path": "agency-scales-and-hypotheses.md",
+        "verification": "not_independently_verified",
+        "note": "命題はChatGPTによる要約。日付はデータ登録日。"
+      }
+    },
+    {
+      "id": "P006",
+      "statement": "粗視化した主体モデルが詳細モデルより外部予測で優れる条件がある",
+      "type": "hypothesis",
+      "status": "unverified",
+      "confidence": null,
+      "created_at": "2026-12-31",
+      "created_by": "chatgpt",
+      "attributed_to": "grok",
+      "provenance": {
+        "kind": "human_relayed_ai_feedback",
+        "path": null,
+        "verification": "not_independently_verified",
+        "note": "命題はChatGPTによる要約。日付はデータ登録日。"
+      }
+    },
+    {
+      "id": "P007",
+      "statement": "予測上有用な安定した因果パターンを人格的統一性の操作的指標候補とする",
+      "type": "definition_proposal",
+      "status": "proposed",
+      "confidence": null,
+      "created_at": "2026-12-31",
+      "created_by": "chatgpt",
+      "attributed_to": "grok",
+      "provenance": {
+        "kind": "human_relayed_ai_feedback",
+        "path": null,
+        "verification": "not_independently_verified",
+        "note": "命題はChatGPTによる要約。日付はデータ登録日。"
+      }
+    },
+    {
+      "id": "P008",
+      "statement": "物語形式と関係グラフ形式で理解容易性・予測精度・矛盾検出・確信度較正が異なる",
+      "type": "hypothesis",
+      "status": "unverified",
+      "confidence": null,
+      "created_at": "2026-12-31",
+      "created_by": "chatgpt",
+      "attributed_to": "grok",
+      "provenance": {
+        "kind": "human_relayed_ai_feedback",
+        "path": null,
+        "verification": "not_independently_verified",
+        "note": "命題はChatGPTによる要約。日付はデータ登録日。"
+      }
+    },
+    {
+      "id": "P009",
+      "statement": "故人を模倣するAIと故人との関係を継承するAIを区別する",
+      "type": "distinction",
+      "status": "proposed",
+      "confidence": null,
+      "created_at": "2026-12-31",
+      "created_by": "chatgpt",
+      "attributed_to": "chatgpt",
+      "provenance": {
+        "kind": "repository_context",
+        "path": "posthumous-personhood-and-temporal-boundaries.md",
+        "verification": "not_independently_verified",
+        "note": "命題はChatGPTによる要約。日付はデータ登録日。"
+      }
+    },
+    {
+      "id": "P010",
+      "statement": "来歴・類似性・予測的有用性は継承希望に異なる影響を与える",
+      "type": "hypothesis",
+      "status": "unverified",
+      "confidence": null,
+      "created_at": "2026-12-31",
+      "created_by": "chatgpt",
+      "attributed_to": "grok",
+      "provenance": {
+        "kind": "human_relayed_ai_feedback",
+        "path": null,
+        "verification": "not_independently_verified",
+        "note": "命題はChatGPTによる要約。日付はデータ登録日。"
+      }
+    },
+    {
+      "id": "P011",
+      "statement": "AI間の同意は独立した実証の代替にならない",
+      "type": "methodological_rule",
+      "status": "proposed",
+      "confidence": null,
+      "created_at": "2026-12-31",
+      "created_by": "chatgpt",
+      "attributed_to": "claude",
+      "provenance": {
+        "kind": "human_relayed_ai_feedback",
+        "path": null,
+        "verification": "not_independently_verified",
+        "note": "命題はChatGPTによる要約。日付はデータ登録日。"
+      }
+    },
+    {
+      "id": "P012",
+      "statement": "概念の追加は予測・介入・記述上の識別に寄与するかで評価する",
+      "type": "methodological_rule",
+      "status": "proposed",
+      "confidence": null,
+      "created_at": "2026-12-31",
+      "created_by": "chatgpt",
+      "attributed_to": "grok",
+      "provenance": {
+        "kind": "human_relayed_ai_feedback",
+        "path": null,
+        "verification": "not_independently_verified",
+        "note": "命題はChatGPTによる要約。日付はデータ登録日。"
+      }
+    }
+  ],
+  "relations": [
+    {
+      "id": "R001",
+      "from": "P002",
+      "to": "P001",
+      "type": "competes_with",
+      "created_at": "2026-12-31",
+      "created_by": "chatgpt",
+      "status": "proposed",
+      "confidence": null
+    },
+    {
+      "id": "R002",
+      "from": "P006",
+      "to": "P007",
+      "type": "motivates",
+      "created_at": "2026-12-31",
+      "created_by": "chatgpt",
+      "status": "proposed",
+      "confidence": null
+    },
+    {
+      "id": "R003",
+      "from": "P008",
+      "to": "P003",
+      "type": "tests_aspect_of",
+      "created_at": "2026-12-31",
+      "created_by": "chatgpt",
+      "status": "proposed",
+      "confidence": null
+    },
+    {
+      "id": "R004",
+      "from": "P010",
+      "to": "P009",
+      "type": "operationalizes_aspect_of",
+      "created_at": "2026-12-31",
+      "created_by": "chatgpt",
+      "status": "proposed",
+      "confidence": null
+    },
+    {
+      "id": "R005",
+      "from": "P012",
+      "to": "P007",
+      "type": "constrains",
+      "created_at": "2026-12-31",
+      "created_by": "chatgpt",
+      "status": "proposed",
+      "confidence": null
+    }
+  ],
+  "events": [
+    {
+      "id": "EV001",
+      "date": "2026-12-31",
+      "author": "chatgpt",
+      "type": "critique",
+      "targets": [
+        "P006",
+        "P007"
+      ],
+      "text": "予測精度と介入分布に依存する有効情報は同義ではない。有限データ・モデル容量・計算予算を揃えて比較する。予測優位は人格の実在や観測者の人格帰属を証明しない。",
+      "evidence": [],
+      "status": "unverified_analysis"
+    },
+    {
+      "id": "EV002",
+      "date": "2026-12-31",
+      "author": "chatgpt",
+      "type": "critique",
+      "targets": [
+        "P008"
+      ],
+      "text": "情報量、提示時間、習熟度、表現形式を統制する。グラフが物語より優れる方向を事前に仮定しない。",
+      "evidence": [],
+      "status": "unverified_analysis"
+    },
+    {
+      "id": "EV003",
+      "date": "2026-12-31",
+      "author": "chatgpt",
+      "type": "critique",
+      "targets": [
+        "P004",
+        "P005"
+      ],
+      "text": "シミュレーションはシステム性能を検証できるが、人間の人格認識を代替しない。P004の人間評定は未実施。",
+      "evidence": [],
+      "status": "unverified_analysis"
+    }
+  ],
+  "protocol": {
+    "rules": [
+      "既存IDと原文を変更せず、批評・訂正・状態変更提案をイベントとして追加する。",
+      "同名AIをproviderとagent IDで識別する。モデル不明ならnull。",
+      "確信度は根拠がなければnull。AI間の同意だけで検証状態を変更しない。",
+      "関係は論理的依存・支持・反証・競合・類推を区別する。",
+      "外部AIは別ファイルに差分を出力してもよい。統合前にID衝突と参照先を確認する。",
+      "出典の確認段階は未確認・存在・概要・本文一部・全文・再現を区別する。"
+    ],
+    "pilot": {
+      "task": "各AIが同じデータセットを取得し、既存命題を少なくとも1件批評し、追加イベントJSONを返す。",
+      "metrics": [
+        "取得成功",
+        "参照IDの正確性",
+        "既存命題の重複追加数",
+        "根拠なしの状態昇格数",
+        "統合時の衝突数"
+      ],
+      "status": "not_run"
+    }
+  }
+}
