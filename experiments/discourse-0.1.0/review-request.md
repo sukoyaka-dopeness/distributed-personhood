@@ -1,0 +1,3 @@
+# Claude / Grok 共通レビュー依頼
+分散人格研究の議論交換用 E2R Extension 0.1.0 の独立レビューをお願いします。E2R Core https://github.com/sukoyaka-dopeness/e2r-spec/blob/main/spec/core.md と、https://github.com/sukoyaka-dopeness/distributed-personhood/tree/main/experiments/discourse-0.1.0 の5資料（仕様、schema、sample、交換、配置）を読んでください。取得不能な資料は明示してください。他 AI の回答は参照しないでください。
+検討点: Core 適合、Relation への批評、意味と来歴、検証状態と運用状態の分離、確信度、ID 衝突、差分統合、未知 Extension 保持、過剰設計、汎用性、情報デブリ、分割と参照整合性。具体的な反例と最小修正を優先し、必須修正・任意改善・保留を区別してください。平文で自由に批評し、最後に JSON の提案一覧（reviewer, date, target, severity, issue, proposedChange, rationale）を添えてください。原データを変更せず、同意を実証と扱わないでください。モデル名は自己申告として記録します。
